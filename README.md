@@ -58,7 +58,7 @@ PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; YOLO &nbsp;&nbsp; |&nbsp;&nbsp; ResNet &nbsp;
 * **Result:** **92.4% mean ADD** accuracy on LINEMOD, outperforming the RGB-only baseline by **+7.9%**.
 
 #### [Multimodal Speech Emotion Recognition](https://github.com/ameermasood/MultimodalSpeechEmotionRecognition)
-PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; Torchaudio &nbsp;&nbsp; |&nbsp;&nbsp; Hugging Face (Transformers, PEFT)
+PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; Torchaudio &nbsp;&nbsp; |&nbsp;&nbsp; Hugging Face (Transformers, PEFT) &nbsp;&nbsp; |&nbsp;&nbsp; Gradio &nbsp;&nbsp; |&nbsp;&nbsp; HTML/CSS
 
 * **Objective:** High-fidelity speech emotion recognition evaluated on the complex ESD and IEMOCAP speech corpuses.
 * **Architecture:** **Voxtral-mini-3B** audio-language model fine-tuned with **LoRA** and **DoRA** PEFT on ESD & IEMOCAP.
