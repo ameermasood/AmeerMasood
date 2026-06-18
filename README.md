@@ -64,9 +64,9 @@ PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; Torchaudio &nbsp;&nbsp; |&nbsp;&nbsp; Hugging
 * **Architecture:** **Voxtral-mini-3B** audio-language model fine-tuned with **LoRA** and **DoRA** PEFT on ESD & IEMOCAP.
 * **Result:** **0.84 macro-F1** in-domain and **0.63 zero-shot** cross-domain generalization.
 
-#### [Dialect Adaptation of Large Language Models for Sarcasm and Sentiment Detection](https://github.com/ameermasood/FigLangUnderstanding)
-PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; Hugging Face &nbsp;&nbsp; |&nbsp;&nbsp; RoBERTa &nbsp;&nbsp; |&nbsp;&nbsp; Adapters
+#### [LLM Dialect Adaptation for Sarcasm and Sentiment via Mixture-of-Adapters and Tensor-of-Cues](https://github.com/ameermasood/FigLangUnderstanding)
+PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; Hugging Face (Transformers, PEFT/LoRA) &nbsp;&nbsp; |&nbsp;&nbsp; RoBERTa &nbsp;&nbsp; |&nbsp;&nbsp; Mistral-7B &nbsp;&nbsp; |&nbsp;&nbsp; XLM-RoBERTa &nbsp;&nbsp;
 
-* **Objective:** Detecting sarcasm, irony, and sentiment under severe dialectal and domain shifts.
-* **Architecture:** **RoBERTa-Large** ensemble with **Mixture-of-Adapters (MoA)** and a **Tensor-of-Cues (ToC)** prompt-tuning mechanism.
-* **Result:** **+16%** cross-variety sarcasm classification and **+18%** zero-shot dialect adaptation.
+* **Objective:** Robust sarcasm and sentiment classification across regional English dialects (Australian, Indian, British) and domain shifts (Google Reviews vs. Reddit).
+* **Architecture:** Two custom extensions over BERT/RoBERTa/Mistral-7B baselines — **(1) Mixture-of-Adapters (MoA)**: low-rank PEFT adapter routing on RoBERTa via a gating network; **(2) Variety-Aware Tensor-of-Cues (VA-ToC)**: an XLM-RoBERTa variety classifier maps dialect to hyperbolic embeddings injected as structured prompts into Mistral-7B.
+* **Result:** MoA raises cross-variety sarcasm Macro-F1 from **0.49 → 0.65 (+33.7%)** by preventing representation collapse under regional shift. VA-ToC raises zero-shot sarcasm Macro-F1 from **0.20 → 0.38 (+89.6%)** on Mistral-7B via structured pragmatic cues.
