@@ -64,7 +64,7 @@ PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; Torchaudio &nbsp;&nbsp; |&nbsp;&nbsp; Hugging
 * **Architecture:** **Voxtral-mini-3B** audio-language model fine-tuned with **LoRA** and **DoRA** PEFT on ESD & IEMOCAP.
 * **Result:** **0.84 macro-F1** in-domain and **0.63 zero-shot** cross-domain generalization.
 
-#### [LLM Dialect Adaptation for Sarcasm and Sentiment via Mixture-of-Adapters and Tensor-of-Cues](https://github.com/ameermasood/FigLangUnderstanding)
+#### [LLM Adaptation for Sarcasm and Sentiment via Mixture-of-Adapters and Tensor-of-Cues](https://github.com/ameermasood/FigLangUnderstanding)
 PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; Hugging Face (Transformers, PEFT/LoRA) &nbsp;&nbsp; |&nbsp;&nbsp; RoBERTa &nbsp;&nbsp; |&nbsp;&nbsp; Mistral-7B &nbsp;&nbsp; |&nbsp;&nbsp; XLM-RoBERTa &nbsp;&nbsp;
 
 * **Objective:** Robust sarcasm and sentiment classification across regional English dialects (Australian, Indian, British) and domain shifts (Google Reviews vs. Reddit).
