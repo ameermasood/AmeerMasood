@@ -20,12 +20,6 @@ Data Scientist | M.Sc. in Data Science @ Politecnico di Torino | B.Sc. in Mathem
       </td>
     </tr>
     <tr>
-      <td align="right" valign="middle" style="white-space: nowrap;"><b>LLMs & Generative AI</b></td>
-      <td align="left" valign="middle">
-        &nbsp;&nbsp; LangChain &nbsp;|&nbsp; LangGraph &nbsp;|&nbsp; LlamaIndex &nbsp;|&nbsp; Ollama
-      </td>
-    </tr>
-    <tr>
       <td align="right" valign="middle" style="white-space: nowrap;"><b>Data Analytics & Visualization</b></td>
       <td align="left" valign="middle">
         &nbsp;&nbsp; Power BI &nbsp;|&nbsp; Excel &nbsp;|&nbsp; Pandas &nbsp;|&nbsp; NumPy &nbsp;|&nbsp; Matplotlib &nbsp;|&nbsp; Seaborn
