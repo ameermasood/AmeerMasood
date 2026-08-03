@@ -1,5 +1,5 @@
 # Amir Masoud Almasi
-Data Scientist | M.Sc. in Data Science @ Politecnico di Torino | B.Sc. in Mathematics | Ex-Data Analyst @ MCI (1+ year)
+AI Engineer Intern @ LINKS | M.Sc. in Data Science @ Politecnico di Torino | B.Sc. in Mathematics | Ex-Data Analyst @ MCI (1+ year)
 
 <hr>
 
