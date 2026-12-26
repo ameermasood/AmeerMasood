@@ -38,12 +38,6 @@ AI Engineer Intern @ LINKS | M.Sc. in Data Science @ Politecnico di Torino | B.S
 
 ### Selected Projects
 
-#### [Multi-Agent Historical Fact-Checking RAG](https://github.com/ameermasood/MultiAgentRAGHistoricus) (In Development)
-Python &nbsp;&nbsp; |&nbsp;&nbsp; LangChain &nbsp;&nbsp; |&nbsp;&nbsp; LangGraph &nbsp;&nbsp; |&nbsp;&nbsp; LlamaIndex &nbsp;&nbsp; |&nbsp;&nbsp; ChromaDB &nbsp;&nbsp; |&nbsp;&nbsp; DeepEval
-
-* **Objective:** Build a fact-checking system that can verify historical claims using RAG.
-* **Architecture:** Cyclic **LangGraph** workflow with specialized agents (Router, Librarian, Historian, Judge) over a **ChromaDB** + **LlamaIndex** retrieval stack with **Nomic** embeddings.
-
 #### [RGB-D 6D Object Pose Estimation via Residual Neural Networks](https://github.com/ameermasood/HeatNet)
 PyTorch &nbsp;&nbsp; |&nbsp;&nbsp; YOLO &nbsp;&nbsp; |&nbsp;&nbsp; ResNet &nbsp;&nbsp; |&nbsp;&nbsp; OpenCV &nbsp;&nbsp; |&nbsp;&nbsp; NumPy &nbsp;&nbsp; |&nbsp;&nbsp; Pandas
 
